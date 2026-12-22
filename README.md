@@ -22,11 +22,6 @@ Early.
 | Metadata check, browser login | a real Access application |
 | Service tokens | a stand-in server in the test suite |
 
-The real Access application was checked on macOS. The copy of this library in
-[ServerBox](https://github.com/lollipopkit/ServerBox/tree/main/crates/sbm_cloudflare)
-was also tested end to end on an iOS simulator and an Android emulator
-([ServerBox#2177](https://github.com/lollipopkit/ServerBox/pull/2177)).
-
 ## Command
 
 ```sh
